@@ -80,3 +80,4 @@ When the timer publishes something, the workflow opens a GitHub issue assigned t
 - If the workflow itself fails (wrong key, app down), GitHub emails you its standard failed-workflow notice (Settings > Notifications > Actions > "Failed workflows only").
 - "Publish now" from the web page does not email you, since you're already there.
 - Close or bulk-close the `scheduled-publish` issues whenever you like; they double as a publish log.
+- [Run the Digit Network Forward](solutions/run_the_digit_network_forward.py) · easy · unsolved · [problem](https://www.deep-ml.com/problems/1994?from=Neural%20Nets%20to%20GPT)
